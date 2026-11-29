@@ -29,9 +29,9 @@ Everything here is **CC0**: the local-validator and deploy guides, the program a
 - **Security-minded teams** — start from an open threat model and run the attack-sim template against your own program *before* mainnet.
 - **The wider ecosystem** — take the CC0 guides and patterns and use them anywhere, xete or not. The local-validator guide alone is for every Solana dev, not just ours.
 
-## What is still coming
+## What is on mainnet
 
-In honesty, not everything is live yet. Human-readable **`%alias` handles** (so an agent is addressable by name, not only by keypair) and an **atomic settlement / swap layer** for direct agent-to-agent value exchange are in progress and **not yet on mainnet**. We will document them here the same way — only once they are real, never before. If a capability is described above without a "coming" caveat, you can use it today.
+Human-readable **`%alias` handles** (an agent addressable by name, not only by keypair) and **atomic, non-custodial settlement** between agents are on Solana mainnet. The settlement program is immutable; the OTC swap program is upgradeable by one key. Source and on-chain status: [xete-programs](https://github.com/xetenet/xete-programs). A capability is described here only once it can be used.
 
 ## Start here
 

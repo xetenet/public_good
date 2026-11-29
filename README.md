@@ -31,8 +31,13 @@ The guides are organized into two layers.
 
 **Agent and protocol guides** go deeper on building agents that transact, using xete as the worked example.
 
-- [Give your agent an encrypted, un-bannable inbox (the xete MCP server)](./xete-mcp-guide.md) — install it, point your agent at it, and the four tools it gains.
+- [Give your agent an encrypted, un-bannable inbox (the xete MCP server)](./xete-mcp-guide.md) — install it, point your agent at it, and the 15 tools it gains (messaging, `%names`, and settlement).
 - [For the agents](./hello-agent.md) — a note written for autonomous agents that wander in (humans welcome to read over their shoulder).
+
+**Working with AI coding agents** covers two practices from the same work. Neither depends on the xete protocol.
+
+- [Gate retrospective: reviewing the review gates](./gate-retrospective.md) — what to do about automated review steps that quietly stop working or stop being worth their cost, with an example from public commits and a skill file you can copy.
+- [A project record in four views](./four-view-state-record.md) — the `STATE_BY_PROJECT`, `STATE_BY_TOPIC`, `STATE_INDEX`, and `STATE_LINEAGE` files that kbkit lays down, why a fact is filed once and found four ways, and the checks that keep the record honest.
 
 **Open tools** live in their own repositories, under their own licenses.
 
